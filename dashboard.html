@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+<div class="container">
+    <h2>Student Dashboard</h2>
+
+    <div class="dashboard-info">
+        <p><strong>Enrolment Number:</strong> 202504104610033</p>
+    </div>
+
+    <div class="elective-section">
+        <h3>Select One Elective Subject</h3>
+
+        <form onsubmit="return validateSelection()">
+            <label>
+                <input type="radio" name="elective" value="NLP"> NLP
+            </label>
+
+            <label>
+                <input type="radio" name="elective" value="IoT"> IoT
+            </label>
+
+            <label>
+                <input type="radio" name="elective" value="DevOps"> DevOps
+            </label>
+
+            <button type="submit">Submit</button>
+        </form>
+
+        <p id="message"></p>
+    </div>
+</div>
+
+</body>
+</html>
